@@ -9,4 +9,7 @@ import { RouterLink } from '@angular/router';
 })
 export class FooterComponent {
 
+  get currentYear(){
+    return new Date().getFullYear();
+  }
 }
